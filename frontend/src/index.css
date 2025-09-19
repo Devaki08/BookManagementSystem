@@ -1,0 +1,172 @@
+/* /* src/index.css - minimal styling to match your screenshot layout */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f7f9fb;
+  margin: 0;
+  padding: 24px;
+}
+
+.page-container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.header-card {
+  background: white;
+  border-radius: 8px;
+  padding: 22px;
+  margin-bottom: 16px;
+  box-shadow: 0 1px 6px rgba(20, 30, 50, 0.06);
+  text-align: center;
+  position: relative;
+}
+
+.header-card h1 {
+  margin: 0 0 12px 0;
+}
+
+.controls-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  justify-content: space-between;
+  width: 100%;
+  margin-top: 8px;
+}
+
+.controls-row .search-input {
+  width: 300px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #e0e6ef;
+  outline: none;
+}
+
+.controls-row .filter-select {
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #e0e6ef;
+}
+
+.add-small-btn {
+  background: #e8f0ff;
+  color: #0d47a1;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.table-card {
+  margin-top: 18px;
+  background: white;
+  border-radius: 8px;
+  padding: 12px;
+  box-shadow: 0 1px 6px rgba(20, 30, 50, 0.06);
+}
+
+.book-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.book-table th, .book-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #eef3f8;
+  text-align: left;
+  font-size: 14px;
+}
+
+.table-head-row {
+  background: #0d4a82;
+  color: white;
+}
+
+.action-edit, .action-delete {
+  border: none;
+  padding: 6px 8px;
+  margin-left: 6px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.action-edit { background: #e8f4ff; }
+.action-delete { background: #ffecec; }
+
+.pagination-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 16px;
+}
+
+.pager-btn {
+  padding: 8px 14px;
+  border-radius: 6px;
+  background: #eef6ff;
+  border: none;
+  cursor: pointer;
+}
+
+.page-info {
+  color: #333;
+  font-weight: 600;
+}
+
+/* Form styles */
+.form-page {
+  max-width: 700px;
+  margin: 20px auto;
+}
+
+.form-card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 1px 6px rgba(20,30,50,0.06);
+}
+
+.book-form label {
+  display: block;
+  margin-top: 12px;
+  font-weight: 600;
+}
+
+.book-form input, .book-form select {
+  width: 100%;
+  padding: 9px;
+  margin-top: 6px;
+  border-radius: 6px;
+  border: 1px solid #e6eef7;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.btn-primary {
+  background: #0d4a82;
+  color: white;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-secondary {
+  background: #f3f5f8;
+  color: #333;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.error { color: #d32f2f; font-size: 13px; }
